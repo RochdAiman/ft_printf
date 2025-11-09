@@ -80,7 +80,7 @@ ft_printf("Percent sign: %%\n");
 
 ## Author
 
-- `hamzarochd` ([@hamzarochd](https://github.com/hamzarochd))
+- `RochdAiman` ([@RochdAiman](https://github.com/RochdAiman))
 
 ## License
 
